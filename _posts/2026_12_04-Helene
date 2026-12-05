@@ -1,0 +1,134 @@
+---
+title: "Buncombe Went From Gaining to Losing Residents in the Year That Included Hurricane Helene"
+tags: [american-community-survey, north-carolina, hurricane-helene, western-north-carolina, buncombe-county, migration]
+excerpt: "Using the Census Bureau's population estimates and the 2025 one-year American Community Survey, we compare Western North Carolina, its six hardest-hit counties, and Buncombe County with the rest of the state. Buncombe went from gaining about 2,000 people a year from other U.S. counties to losing about 2,000 in the year that included the storm. The ACS suggests that more adults aged 25 to 44 and more children moved out."
+date: 2026-12-05
+---
+
+Hurricane Helene reached western North Carolina on September 26 and 27, 2024. In this post, we use the Census Bureau's county population estimates and the 2025 one-year American Community Survey (ACS), the first full year of the survey collected after the storm, to ask how the affected counties have changed since then and whether those changes were already under way before it. The previous post in this series used the same data to examine the Cape Fear region.
+
+## Why This Matters
+
+The Federal Reserve Bank of Richmond recently published an analysis of the region's housing market, [Post-Hurricane Helene Housing: Where Are We Now?](https://www.richmondfed.org/region_communities/regional_data_analysis/regional_matters/2026/post-hurricane_helene_housing_where_are_we_now) (Taylor Pessin, *Regional Matters*, October 15, 2026). The authors find that Helene slowed the region's population growth and weakened its housing market. The hardest-hit counties lost population between June 2024 and June 2025, and domestic migration fell in all of them. Home price growth in Western North Carolina turned negative in July 2025, and prices in Buncombe fell 4.4 percent between July 2025 and July 2026. The number of homes for sale rose sharply after the storm and returned to levels similar to the rest of the state by May 2026. In the Asheville metro area, growth in asking rents bottomed out in October 2025, at about zero for single-family homes and minus 3.2 percent for apartments, and rental demand remains well below its level before the storm. The authors conclude that the market may be stabilizing but that recovery will take time.
+
+We use the same definition of the affected area so that the two sets of results can be read side by side. We also go beyond housing. The ACS lets us look at employment, labor force participation, incomes, poverty, and vacancy, and at the ages of the people who moved in and out. We use the years from 2019 onward to judge whether a change after the storm departs from what was already happening.
+
+These questions matter for recovery policy. A county that is losing working-age residents faces a different problem than one whose population has held steady while housing costs rose.
+
+## How Do We Assess This Question?
+
+We follow the Richmond Fed in defining Western North Carolina as 24 counties. They are Alleghany, Ashe, Avery, Buncombe, Burke, Caldwell, Cherokee, Clay, Graham, Haywood, Henderson, Jackson, Macon, Madison, McDowell, Mitchell, Polk, Rutherford, Surry, Swain, Transylvania, Watauga, Wilkes, and Yancey. The six hardest-hit counties are the ones with the highest FEMA damage per housing unit, namely Yancey, McDowell, Avery, Mitchell, Ashe, and Buncombe.
+
+![The counties studied: Western North Carolina and the six hardest hit by Hurricane Helene]({{ '/assets/images/helene/H01_map_counties_studied.png' | relative_url }})
+
+We rely on three sources, and each covers a different part of the region. The population estimates cover all 100 counties. Each year runs from July 1 to July 1, so the year ending July 1, 2025 is the first that includes the storm. The one-year ACS covers only counties with 65,000 or more residents. Of the six hardest-hit counties, only Buncombe is that large, so the ACS results in this post focus on Buncombe. Six other Western North Carolina counties are in the file in both 2023 and 2025 (Burke, Caldwell, Henderson, Rutherford, Surry, and Wilkes). The ACS supplemental estimates cover counties of 20,000 or more, but only for a few medians. They add Ashe and McDowell among the hardest hit and 14 of the other 18 Western North Carolina counties.
+
+The ACS collects responses throughout the year, so the 2024 estimates mix about nine months before the storm with about three months after it. We therefore compare 2025, which is entirely after the storm, with 2023, which is entirely before it. Dollar values are in 2025 dollars.
+
+Buncombe is the largest county in the region and was among the hardest hit. Its economy is also far larger and more diversified than those of Yancey, Mitchell, or Avery, so its experience should not be read as theirs.
+
+## What Do We Find?
+
+### Buncombe Went From Gaining to Losing Residents in the Year That Included the Storm
+
+Between July 2023 and July 2025, the six hardest-hit counties grew by 0.5 percent combined. The other 18 Western North Carolina counties grew by 1.0 percent, and the rest of the state grew by 3.3 percent. From 2021 through 2024, the six counties added about 2,500 to 4,000 people each year. In the year ending July 2025, they lost 1,825.
+
+![Population since July 2020: the hardest-hit counties, other Western North Carolina counties, and the rest of the state]({{ '/assets/images/helene/H02_population_index_by_group.png' | relative_url }})
+
+Almost all of that loss was in Buncombe, which fell from 279,227 to 277,417 residents. The five smaller hardest-hit counties still grew over the two years, by between 0.3 percent in Mitchell and 1.9 percent in Avery. Among the 24 Western North Carolina counties, only Watauga lost population over the two years (1.0 percent), and Watauga was already losing residents to other counties before the storm.
+
+![Population change, July 2023 to July 2025, in each Western North Carolina county]({{ '/assets/images/helene/H04_population_change_2023_2025_by_county.png' | relative_url }})
+
+The change came through domestic migration, which counts moves to and from other U.S. counties. Buncombe gained between 1,768 and 2,870 people a year this way from 2021 through 2024. In the year ending July 2025, it lost 2,056, or 7.4 per 1,000 residents. For the six hardest-hit counties as a group, net domestic migration went from 8.1 per 1,000 to minus 3.8. It changed little in the other 18 Western North Carolina counties (from 7.5 to 7.0) and in the rest of the state (from 7.6 to 8.1). The Richmond Fed reports the same figure for Buncombe.
+
+![Net domestic migration per 1,000 residents, year by year]({{ '/assets/images/helene/H03_net_domestic_migration_by_year.png' | relative_url }})
+
+We also compare each county's net domestic migration in the year ending July 2025 with its average over the three years before. The largest drops were in Jackson, from 17.0 to 1.1 per 1,000, and Buncombe, from 7.2 to minus 7.4. In Mitchell and Avery, net in-migration of 10 to 11 per 1,000 fell to about 1. McDowell, Transylvania, and Madison each fell by about 7 per 1,000. Net migration rose in Clay, Graham, Swain, and Caldwell. Jackson is not one of the six hardest-hit counties by the Richmond Fed's measure, which suggests that damage per housing unit and the disruption to migration do not always line up.
+
+![Net domestic migration before and after the storm, each Western North Carolina county]({{ '/assets/images/helene/H07_net_domestic_migration_before_and_after_by_county.png' | relative_url }})
+
+![Where population change came from, July 2023 to July 2025]({{ '/assets/images/helene/H05_sources_of_population_change_2023_2025.png' | relative_url }})
+
+![Population change by county, July 2023 to July 2025]({{ '/assets/images/helene/H06_map_population_change_2023_2025.png' | relative_url }})
+
+These results come with two caveats. The most recent population estimates are built from administrative records that may not capture temporary displacement, such as a family staying with relatives in another county while its home is repaired. The estimates are also revised every year, and the 2025 figures will change.
+
+### Buncombe's Labor Market Held Up, and Most of Its Housing Changes Are Within Sampling Error
+
+The ACS does not show a weaker labor market for Buncombe residents in 2025 than in 2023. The number of employed residents rose 3.6 percent, from 133,804 to 138,669, compared with 4.1 percent in the rest of the state. The employment-population ratio rose 1.4 percentage points, to 58.5 percent, and the unemployment rate fell from 3.1 to 2.5 percent. In the other Western North Carolina counties in the one-year file, employment fell 2.2 percent and the employment-population ratio fell 2.0 points. Most of that decline was in Caldwell, where the number of employed residents fell by about 17 percent.
+
+![Change from 2023 (before Helene) to 2025 (after): Buncombe, other Western North Carolina counties, and the rest of the state]({{ '/assets/images/helene/H08_acs1_change_2023_2025_by_group.png' | relative_url }})
+
+In housing, real median gross rent in Buncombe rose 8.7 percent, from $1,446 to $1,572, compared with 5.0 percent in the rest of the state. The share of renters paying 30 percent or more of their income on rent rose from 51.9 to 56.9 percent. The real median home value fell 2.3 percent, to $440,000, while it rose 3.8 percent in the rest of the state. Among the 44 counties in the one-year file in both years, only one had a larger decline. The Richmond Fed's figures from Zillow, which show Buncombe prices falling 4.4 percent between July 2025 and July 2026, point the same way.
+
+These are changes for a single county, and the margins of error are wide. Of the ten measures we examine, only one changed by more than its margin of error, a 3.9 point drop in the share of workers who work from home. The rent and home value changes are within the range we would expect from sampling alone. They point in the direction we would expect if the usable housing stock had shrunk, but we cannot say that 2025 differs from 2023.
+
+![Buncombe, 2023 to 2025: which changes are larger than sampling error?]({{ '/assets/images/helene/H09_buncombe_change_2023_2025_with_margin_of_error.png' | relative_url }})
+
+![Where Buncombe's change from 2023 to 2025 falls among North Carolina counties]({{ '/assets/images/helene/H11_buncombe_change_compared_with_all_counties.png' | relative_url }})
+
+The year-by-year series adds context. Median rent in Buncombe had already reached $1,594 in 2024, a year that is mostly before the storm, so part of the increase predates Helene. Buncombe's vacancy rate has also been well above the state's for years, at 24.0 percent in 2023 against 11.8 percent statewide, which reflects the area's second homes and short-term rentals. It was 26.9 percent in 2025.
+
+![Buncombe before and after Helene, 2019 to 2025]({{ '/assets/images/helene/H10_buncombe_year_by_year_2019_2025.png' | relative_url }})
+
+Between 2023 and 2025, the number of housing units in Buncombe rose by about 5,700. The number of occupied units changed little, from 104,181 to 104,437. The number of vacant units rose by about 5,400. One possible reading is that homes damaged by the storm and still under repair are counted as vacant. Another is growth in seasonal and short-term rental units. The survey does not allow us to separate the two, and the occupied and vacant counts each carry margins of error of about 4,500 units.
+
+![Buncombe's housing stock, 2019 to 2025]({{ '/assets/images/helene/H12_buncombe_housing_stock_2019_2025.png' | relative_url }})
+
+![Change from 2023 to 2025 in each Western North Carolina county in the 1-year ACS]({{ '/assets/images/helene/H13_acs1_change_2023_2025_by_wnc_county.png' | relative_url }})
+
+### Rents Rose Faster Than in the Rest of the State in Several Smaller Counties
+
+For most of the region, the supplemental estimates are the only ACS source. Median household income changed little. Across the 14 other Western North Carolina counties in the file, the median change was 2.8 percent, against 4.8 percent in the rest of the state. The changes in Ashe (up 13.7 percent) and McDowell (down 2.5 percent) are within their margins of error. Incomes fell by more than the margin of error in Madison (21 percent) and Caldwell (18 percent).
+
+![Median household income, 2023 and 2025: Western North Carolina counties of 20,000 or more people]({{ '/assets/images/helene/H14_supplemental_median_income_wnc_counties.png' | relative_url }})
+
+Across the 14 other Western North Carolina counties, the median rent increase was 14.2 percent, about twice the 6.8 percent in the rest of the state. In McDowell, one of the six hardest hit, median rent rose 24 percent, from $821 to $1,017. This increase is larger than its margin of error, as are the increases in Macon (28 percent), Jackson (28 percent), Burke (24 percent), and Watauga (19 percent). McDowell's median home value rose from about $180,000 to $285,000. That change is also larger than its margin of error, but it is large enough that we would wait for another year of data before relying on it.
+
+![Median gross rent, 2023 and 2025: Western North Carolina counties of 20,000 or more people]({{ '/assets/images/helene/H15a_supplemental_median_gross_rent_wnc_counties.png' | relative_url }})
+
+![Median home value, 2023 and 2025: Western North Carolina counties of 20,000 or more people]({{ '/assets/images/helene/H15b_supplemental_median_home_value_wnc_counties.png' | relative_url }})
+
+Our rent results differ from the Richmond Fed's. Zillow's rent index for the Asheville metro area shows growth in asking rents falling to about zero for single-family homes and to minus 3.2 percent for apartments by October 2025, along with a sharp drop in rental demand. The ACS shows median gross rent in Buncombe rising 8.7 percent between 2023 and 2025. The two measure different things. Zillow tracks asking rents on new leases. The ACS measures what all renters pay, including those whose leases began before the storm, and our comparison runs from 2023 to 2025. Buncombe's ACS rent had also already reached $1,594 in 2024. Because the ACS increase for Buncombe is within its margin of error, we would not read much into the difference.
+
+### More Working-Age Adults and Children Moved Out of Buncombe
+
+The 2025 ACS asks where people lived one year earlier, so its migration figures cover moves made after the storm. The move-out table is withheld for most counties. For comparison, we therefore add together the 11 other North Carolina counties with complete migration tables in both 2023 and 2025.
+
+Among Buncombe residents aged 25 to 34, net domestic migration went from minus 11 per 1,000 in 2023 to minus 57 in 2025. The out-migration rate for that group rose from 129 to 169 per 1,000. In the 11 comparison counties, net migration for 25- to 34-year-olds fell from 13 to 1 per 1,000. In Buncombe, the change was also large for those aged 35 to 44 (from 22 to minus 22 per 1,000), 55 to 64 (from 50 to minus 28), and under 18 (from minus 14 to minus 33). Among residents 65 and over, the changes were smaller.
+
+![Migration by age, 2023 and 2025: Buncombe and 11 other North Carolina counties]({{ '/assets/images/helene/H16_migration_by_age_2023_2025.png' | relative_url }})
+
+The age profile of those leaving shifted somewhat. In 2025, 29 percent of the people who moved out of Buncombe to another U.S. county were aged 25 to 34, compared with 14 percent of its residents. In 2023, that share was 26 percent, and 18- to 24-year-olds made up a larger share of those leaving (20 percent, against 15 percent in 2025).
+
+![Age of people moving in and out, 2023 and 2025: Buncombe and 11 other North Carolina counties]({{ '/assets/images/helene/H17_age_of_movers_2023_2025.png' | relative_url }})
+
+The 2019 figures help separate the storm from a longer trend. In 2019, net migration among Buncombe's 25- to 34-year-olds was minus 7 per 1,000, close to the 2023 figure. The 2025 figure is well below both. Children and adults aged 35 to 44 left at higher rates at the same time, which is consistent with families with children moving out. The survey does not tell us why anyone moved.
+
+The population counts by age point in the same direction. Between 2023 and 2025, the number of Buncombe residents under 18 fell by about 3,100 (6.4 percent), and the number aged 35 to 44 fell by about 2,300 (5.9 percent). Both groups grew in the 11 comparison counties. Buncombe's population aged 75 and over grew by 16 percent, compared with 21 percent in the comparison counties.
+
+![Population change by age, 2023 to 2025: Buncombe and 11 other North Carolina counties]({{ '/assets/images/helene/H18_population_change_by_age_2023_2025.png' | relative_url }})
+
+![Net domestic migration by age, 2019 to 2025: Buncombe and 10 other North Carolina counties]({{ '/assets/images/helene/H19_net_migration_by_age_2019_2025.png' | relative_url }})
+
+![Residents by age, 2019 to 2025: Buncombe and 10 other North Carolina counties]({{ '/assets/images/helene/H20_residents_by_age_2019_2025.png' | relative_url }})
+
+Migration rates by age for a single county carry large margins of error, which we did not compute here. We place more weight on the fact that the population estimates, which do not come from the survey, show the same change in Buncombe's domestic migration.
+
+## Taken Together
+
+In the year that included the storm, Buncombe went from gaining about 2,000 people a year from other U.S. counties to losing about the same number. The ACS suggests that adults aged 25 to 44 and children made up much of that loss. In the smaller hardest-hit counties, the population kept growing, but net in-migration nearly stopped in Mitchell and Avery and slowed in McDowell, Yancey, and Ashe.
+
+The ACS shows no decline in employment among Buncombe residents. The people who left may have been less likely to be working, recovery work may have employed many of those who stayed, or the survey may be too noisy at the county level to detect a modest change. We cannot tell these explanations apart.
+
+Rents rose faster in Buncombe and in much of the region than in the rest of the state, and in McDowell and several other counties the increases are larger than sampling error. This is not the same as the Richmond Fed's finding that asking rents in the Asheville area weakened after the storm, and the two sources measure different things. In Buncombe, the ACS rent increase began before the storm, and home values fell, as they did in the Richmond Fed's data.
+
+We see three reasons for caution. First, most of what we can say about the hardest-hit counties comes from Buncombe, and its large and diversified economy makes it the county most able to absorb a shock of this kind. The counties where we would expect the largest effects are largely the ones the one-year survey does not cover. Second, a comparison of 2023 with 2025 attributes to the storm any change over those two years, including changes that would have happened anyway. Third, the ACS samples addresses, and households displaced from damaged homes may be missed or counted in a different county than the one they lived in before.
+
+## What's Next
+
+The 2026 one-year ACS will give a second full year after the storm and show whether the out-migration from Buncombe continued or reversed. The five-year estimates covering 2025 and later years will eventually describe Yancey, Mitchell, Avery, and the other mountain counties that the one-year data do not cover.
+
+---
+
+*Data. U.S. Census Bureau, county population estimates, Vintage 2025. American Community Survey 1-year estimates for 2019 and 2021 to 2025, including tables B07001 and B07401 on migration by age and B01001 on population by age. American Community Survey 1-year supplemental estimates for 2023 and 2025. The definition of Western North Carolina and of the six hardest-hit counties follows Taylor Pessin, ["Post-Hurricane Helene Housing: Where Are We Now?"](https://www.richmondfed.org/region_communities/regional_data_analysis/regional_matters/2026/post-hurricane_helene_housing_where_are_we_now), Regional Matters, Federal Reserve Bank of Richmond, October 15, 2026. Dollar values are in 2025 dollars, adjusted with the Consumer Price Index for All Urban Consumers. Margins of error
