@@ -22,7 +22,6 @@ working_papers:
     date: "December 2026"
   - title: "Program Access and Disability Receipt: Evidence from the Conn Fraud"
     date: "December 2026"
-  
 ---
 
 
