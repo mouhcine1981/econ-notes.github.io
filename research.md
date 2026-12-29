@@ -3,6 +3,25 @@ layout: page
 title: Applied Reports, Academic research, and Presentations
 eyebrow: 
 permalink: /research/
+# Working papers, in display order (titles and dates only).
+# For coauthors, add a line such as:  with: "A. Name"
+working_papers:
+  - title: "When the College Closes: Foot Traffic, Jobs, and Housing after Small-College Closures"
+    date: "December 2026"
+  - title: "Winning the Project: Hiring, Earnings, and Housing after North Carolina's Job Development Investment Grants"
+    date: "December 2026"
+  - title: "Does the Entry of Low-Cost Airlines Influence Regional Economic Growth?"
+    date: "December 2026"
+  - title: "On WARN Notices and Economic Activity"
+    date: "December 2026"
+  - title: "Does Place-Based Policy Work? Evidence from North Carolina's County Distress Tier System"
+    date: "December 2026"
+  - title: "Where Does the Dividend Go? Spatial Evidence on Consumer Activity from Alaska's Universal Cash Transfer"
+    date: "December 2026"
+  - title: "Program Access and Disability Receipt: Evidence from the Conn Fraud"
+    date: "December 2026"
+  - title: "Financial Resources and Hospital Visits"
+    date: "November 2026"
 ---
 
 
@@ -181,50 +200,14 @@ permalink: /research/
 
 <h3>Working Papers</h3>
 
-{% assign academic_folder = "/papers/academic/" %}
-{% assign academic_papers = site.static_files | where_exp: "f", "f.extname == pdf_ext" %}
-{% assign academic_papers = academic_papers | where_exp: "f", "f.path contains academic_folder" %}
-{% assign academic_papers = academic_papers | sort: "name" | reverse %}
-
 <div class="paper-list" id="academic-list" data-per-page="5">
-{% for file in academic_papers %}
-  {% assign name_no_ext = file.name | remove: '.pdf' %}
-  {% assign normalized_name = name_no_ext | replace: '_', '-' | replace: ' ', '-' %}
-  {% assign parts = normalized_name | split: '-' %}
-  {% assign part_count = parts | size %}
-  {% if part_count >= 3 %}
-    {% assign paper_year = parts[0] %}
-    {% assign paper_month = parts[1] %}
-    {% assign paper_title = "" %}
-    {% assign word_count = 0 %}
-    {% for word in parts %}
-      {% if forloop.index0 >= 2 %}
-        {% assign cap_word = word | capitalize %}
-        {% if word_count == 0 %}
-          {% assign paper_title = cap_word %}
-        {% else %}
-          {% assign paper_title = paper_title | append: " " | append: cap_word %}
-        {% endif %}
-        {% assign word_count = word_count | plus: 1 %}
-      {% endif %}
-    {% endfor %}
-    {% assign date_str = paper_year | append: "-" | append: paper_month | append: "-01" %}
-    {% assign display_date = date_str | date: "%B %Y" %}
-  {% else %}
-    {% assign paper_title = name_no_ext | replace: '-', ' ' | replace: '_', ' ' | capitalize %}
-    {% assign display_date = file.modified_time | date: "%B %Y" %}
-  {% endif %}
+{% for wp in page.working_papers %}
   <div class="paper-item">
-    <span class="paper-date">{{ display_date }}</span>
-    <span class="paper-title">{{ paper_title }}</span>
-    <a class="paper-link" href="{{ file.path | relative_url }}">PDF</a>
+    <span class="paper-date">{{ wp.date }}</span>
+    <span class="paper-title">{{ wp.title }}{% if wp.with %} (with {{ wp.with }}){% endif %}</span>
   </div>
 {% endfor %}
 </div>
-
-{% if academic_papers.size == 0 %}
-<p>No working paper PDFs uploaded yet. Drop a PDF into <code>papers/academic/</code> to see it appear here.</p>
-{% endif %}
 
 <div class="paper-pagination" id="academic-list-pagination"></div>
 
