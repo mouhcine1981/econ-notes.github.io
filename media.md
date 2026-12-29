@@ -16,6 +16,48 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
 </div>
 
 <div class="paper-item">
+  <span class="paper-date">Dec 2026</span>
+  <span class="paper-title">WWAY &mdash; "Publix expansion brings more grocery store competition to the Cape Fear."</span>
+  <a class="paper-link" href="https://www.wwaytv3.com/publix-expansion-brings-more-grocery-store-competition-to-the-cape-fear/" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Dec 2026</span>
+  <span class="paper-title">Brunswick Beacon &mdash; "Brunswick County's healthcare workforce lags behind population growth," on his research into local health care capacity.</span>
+  <a class="paper-link" href="https://www.newsargus.com/brunswick_beacon/news/brunswick-county-s-healthcare-workforce-lags-behind-population-growth/article_ff2bd60d-9a9d-537a-b0f5-b374cfc94bb3.html" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Dec 2026</span>
+  <span class="paper-title">North Brunswick News &mdash; "Growing older, growing faster: Brunswick County's health care challenge."</span>
+  <a class="paper-link" href="https://www.nrcolumbus.com/northbrunswicknews/growing-older-growing-faster-brunswick-countys-health-care-challenge/article_1989ddf5-b66c-438d-8948-a15fd0c55598.html" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Dec 2026</span>
+  <span class="paper-title">StarNews &mdash; "Novant Health looks at 'the long game' for serving Brunswick County."</span>
+  <a class="paper-link" href="https://www.starnewsonline.com/story/news/healthcare/2026/12/04/novant-health-brunswick-county-nc-officials-address-healthcare-demand/93028012007/" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Dec 2026</span>
+  <span class="paper-title">WWAY &mdash; "Healthcare access falling behind fast-growing Brunswick County."</span>
+  <a class="paper-link" href="https://www.wwaytv3.com/healthcare-access-falling-behind-fast-growing-brunswick-county/" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Dec 2026</span>
+  <span class="paper-title">WECT &mdash; "As Brunswick County grows, Novant outlines plans to meet healthcare demand."</span>
+  <a class="paper-link" href="https://www.wect.com/2026/12/04/brunswick-county-grows-novant-outlines-plans-meet-health-care-demand/" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Dec 2026</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "Novant Health targets Brunswick County healthcare gaps."</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/health_care/2026/12/04/novant_health_targets_brunswick_county_healthcare_gaps/28101" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
   <span class="paper-date">Nov 2026</span>
   <span class="paper-title">WWAY &mdash; "Dow surges more than 1,500 points after midterms, but affordability concerns remain."</span>
   <a class="paper-link" href="https://www.wwaytv3.com/dow-surges-more-than-1500-points-after-midterms-but-affordability-concerns-remain/" target="_blank" rel="noopener">Read</a>
@@ -25,6 +67,12 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
   <span class="paper-date">Oct 2026</span>
   <span class="paper-title">All Things Leland &mdash; "Brunswick County's Role in the Regional Economy," a conversation on jobs, housing costs, and migration.</span>
   <a class="paper-link" href="https://www.allthingsleland.com/p/brunswick-countys-role-in-the-regional" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Oct 2026</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "Big projects having or set to have major local impacts."</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/wilmingtonbiz_magazine/2026/10/02/big_projects_having_or_set_to_have_major_local_impacts/27850" target="_blank" rel="noopener">Read</a>
 </div>
 
 <div class="paper-item">
@@ -41,6 +89,12 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
 
 <div class="paper-item">
   <span class="paper-date">Sep 2026</span>
+  <span class="paper-title">WWAY &mdash; "Novant releases updated Economic Impact Analysis for Cape Fear region," on the analysis he conducted.</span>
+  <a class="paper-link" href="https://www.wwaytv3.com/novant-releases-updated-economic-impact-analysis-for-cape-fear-region/" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Sep 2026</span>
   <span class="paper-title">StarNews &mdash; "Record tourism spending fuels jobs, tax savings in the Wilmington area."</span>
   <a class="paper-link" href="https://www.starnewsonline.com/story/business/economy/2026/09/14/wilmington-nc-tourism-growth-brings-jobs-taxes-and-questions/91370587007/" target="_blank" rel="noopener">Read</a>
 </div>
@@ -49,6 +103,12 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
   <span class="paper-date">Sep 2026</span>
   <span class="paper-title">WWAY &mdash; "NCDOT to host public hearings on Cape Fear Memorial Bridge replacement options."</span>
   <a class="paper-link" href="https://www.wwaytv3.com/ncdot-to-host-public-hearings-on-cape-fear-memorial-bridge-replacement-options/" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Sep 2026</span>
+  <span class="paper-title">North Brunswick News &mdash; "Beyond the boom: What comes next for Brunswick County's economy?" an interview on growth and migration.</span>
+  <a class="paper-link" href="https://www.nrcolumbus.com/northbrunswicknews/beyond-the-boom-what-comes-next-for-brunswick-county-s-economy/article_4f67223e-a5e6-4c74-a915-8dc08ff256ab.html" target="_blank" rel="noopener">Read</a>
 </div>
 
 <div class="paper-item">
@@ -97,6 +157,12 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
   <span class="paper-date">May 2026</span>
   <span class="paper-title">WHQR &mdash; "UNCW's Mouhcine Guettabi on the economics of a toll bridge," on the proposed Cape Fear Memorial Bridge replacement.</span>
   <a class="paper-link" href="https://www.whqr.org/show/the-newsroom/2026-05-10/ray-funderburk-on-his-cfcc-settlement-uncws-mouhcine-guettabi-on-the-economics-of-a-toll-bridge" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">May 2026</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "Top rankings: A closer look at area growth."</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/more_news/2026/05/06/top_rankings_a_closer_look_at_area_growth/27456" target="_blank" rel="noopener">Read</a>
 </div>
 
 <div class="paper-item">
@@ -167,6 +233,12 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
 
 <div class="paper-item">
   <span class="paper-date">Jan 2026</span>
+  <span class="paper-title">Cape Fear Business Roundtable &mdash; "2026 Economic Outlook with Dr. Mouhcine Guettabi, UNCW Regional Economist," a podcast interview with Frank Williams.</span>
+  <a class="paper-link" href="https://capefearbusiness.com/2026-economic-outlook-with-dr-mouhcine-guettabi-uncw-regional-economist/" target="_blank" rel="noopener">Listen</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Jan 2026</span>
   <span class="paper-title">WWAY &mdash; "Paper over plastic, using cash could help you save money."</span>
   <a class="paper-link" href="https://www.wwaytv3.com/paper-over-plastic-using-cash-could-help-you-save-money/" target="_blank" rel="noopener">Read</a>
 </div>
@@ -214,6 +286,12 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
 </div>
 
 <div class="paper-item">
+  <span class="paper-date">Aug 2025</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "Tariffs impact logistics industry."</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/more_news/2025/08/06/tariffs_impact_logistics_industry/26751" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
   <span class="paper-date">Jul 2025</span>
   <span class="paper-title">WilmingtonBiz &mdash; "Buyers, sellers in tug-of-war as both sides deal with market conditions."</span>
   <a class="paper-link" href="https://www.wilmingtonbiz.com/real_estate_-_residential/2025/07/07/buyers_sellers_in_tug-of-war_as_both_sides_deal_with_market_conditions/26672" target="_blank" rel="noopener">Read</a>
@@ -244,6 +322,18 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
 </div>
 
 <div class="paper-item">
+  <span class="paper-date">Apr 2025</span>
+  <span class="paper-title">Cape Fear Business Roundtable &mdash; "Dr. Mouhcine Guettabi, Regional Economist with UNCW," a podcast interview on his career and the economy.</span>
+  <a class="paper-link" href="https://capefearbusiness.com/dr-mouhcine-guettabi-regional-economist-with-uncw/" target="_blank" rel="noopener">Listen</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Mar 2025</span>
+  <span class="paper-title">Port City Daily &mdash; "'Yield dividends for decades': Amazon robotics center to have $163M recurring economic impact, study says," on his impact analysis.</span>
+  <a class="paper-link" href="https://portcitydaily.com/local-news/2025/03/12/yield-dividends-for-decades-amazon-robotics-center-to-have-163m-recurring-economic-impact-study-says/" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
   <span class="paper-date">Feb 2025</span>
   <span class="paper-title">The Assembly &mdash; "The Dive: Importing Talent," on his research into who is hired for Wilmington jobs.</span>
   <a class="paper-link" href="https://www.theassemblync.com/newsletter/the-dive-importing-talent/" target="_blank" rel="noopener">Read</a>
@@ -265,6 +355,12 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
   <span class="paper-date">Dec 2024</span>
   <span class="paper-title">WWAY &mdash; "Holiday spending soars despite growing economic divide."</span>
   <a class="paper-link" href="https://www.wwaytv3.com/holiday-spending-soars-despite-growing-economic-divide/" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Nov 2024</span>
+  <span class="paper-title">WWAY &mdash; "UNCW professor says building more developments will help the region's rising prices."</span>
+  <a class="paper-link" href="https://www.wwaytv3.com/uncw-professor-says-building-more-developments-will-help-the-regions-rising-prices/" target="_blank" rel="noopener">Read</a>
 </div>
 
 <div class="paper-item">
@@ -323,6 +419,24 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
 
 <div class="paper-item">
   <span class="paper-date">Sep 2024</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "Wilmington port plans for potential strike."</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/maritime/2024/09/24/wilmington_port_plans_for_potential_strike/25982" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Sep 2024</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "State, local and global views," a preview of the Economic Outlook Conference speakers.</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/more_news/2024/09/20/state_local_and_global_views/25955" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Sep 2024</span>
+  <span class="paper-title">UNCW News &mdash; "UNCW Drives $3.2 Billion Economic Growth in NC," on his study of the university's economic impact.</span>
+  <a class="paper-link" href="https://www.uncw.edu/news/2024/09/uncw-drives-three-billion-economic-growth-in-nc" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Sep 2024</span>
   <span class="paper-title">WECT &mdash; "'It's the heartbeat of the metropolitan area': Impending shutdowns at state ports as potential union strike looms."</span>
   <a class="paper-link" href="https://www.wect.com/2024/09/11/its-heartbeat-metropolitan-area-impending-shutdowns-state-ports-potential-union-strike-looms/" target="_blank" rel="noopener">Read</a>
 </div>
@@ -376,6 +490,36 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
 </div>
 
 <div class="paper-item">
+  <span class="paper-date">Dec 2023</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "How Brunswick County nabbed a $650M, 500-employee plant deal."</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/wilmingtonbiz_magazine/2023/12/14/how_brunswick_county_nabbed_a_650m_500-employee_plant_deal/25091" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Dec 2023</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "Ready money: Seniors provide floor for region's economy."</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/more_news/2023/12/01/ready_money_seniors_provide_floor_for_regions_economy/25062" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Nov 2023</span>
+  <span class="paper-title">StarNews &mdash; "How Brunswick County's 'migration story' has fueled record economic growth."</span>
+  <a class="paper-link" href="https://www.yahoo.com/news/brunswick-countys-migration-story-fueled-100907709.html" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Nov 2023</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "Economic snapshot: Brunswick County economy fueled by growing, aging population."</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/more_news/2023/11/17/economic_snapshot_brunswick_county_economy_fueled_by_growing_aging_population/25041" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Nov 2023</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "Working it: Employers, organizations toil to meet workforce needs."</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/working_it_employers_organizations_toil_to_meet_workforce_needs/2023/11/17/working_it_employers_organizations_toil_to_meet_workforce_needs/25027" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
   <span class="paper-date">Oct 2023</span>
   <span class="paper-title">WWAY &mdash; "UNCW Professor discusses the economy in relation to conflict in the Middle East."</span>
   <a class="paper-link" href="https://www.wwaytv3.com/the-economy-and-conflict-in-the-middle-east/" target="_blank" rel="noopener">Read</a>
@@ -388,9 +532,27 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
 </div>
 
 <div class="paper-item">
+  <span class="paper-date">Oct 2023</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "Top economists share outlook on Cape Fear region and beyond," from the WilmingtonBiz Expo keynote with Richmond Fed President Tom Barkin.</span>
+  <a class="paper-link" href="https://wilmingtonbiz.com/top_economists_share_outlook_on_cape_fear_region_and_beyond/2023/10/05/top_economists_share_outlook_on_cape_fear_region_and_beyond/24889" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
   <span class="paper-date">Sep 2023</span>
   <span class="paper-title">WilmingtonBiz &mdash; "Sound off: Counting up growth."</span>
   <a class="paper-link" href="https://www.wilmingtonbiz.com/wilmingtonbiz_magazine/2023/09/25/sound_off_counting_up_growth/24837" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Sep 2023</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "At WilmingtonBiz Expo, speakers to share viewpoints on economy."</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/more_news/2023/09/15/at_wilmingtonbiz_expo_speakers_to_share_viewpoints_on_economy/24829" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Jan 2023</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "Panelists cite cautious optimism in talk on job market," from a CREW Cape Fear panel he moderated.</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/panelists_cite_cautious_optimism_in_talk_on_job_market/2023/01/20/panelists_cite_cautious_optimism_in_talk_on_job_market/24061" target="_blank" rel="noopener">Read</a>
 </div>
 
 <div class="paper-item">
@@ -418,9 +580,21 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
 </div>
 
 <div class="paper-item">
+  <span class="paper-date">Dec 2022</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "At chamber's economic summit, experts talk talent and site selection."</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/marketingmedia/2022/12/06/at_chamber%E2%80%99s_economic_summit_experts_talk_talent_and_site_selection/23943" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
   <span class="paper-date">Oct 2022</span>
   <span class="paper-title">WilmingtonBiz &mdash; "Experts share insights on economy, region at conference and expo."</span>
   <a class="paper-link" href="https://www.wilmingtonbiz.com/marketingmedia/2022/10/06/experts_share_insights_on_economy_region%C2%A0at_conference_and_expo/23736" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Sep 2022</span>
+  <span class="paper-title">WilmingtonBiz &mdash; "Missing pieces," on the region's workforce, housing, and infrastructure gaps.</span>
+  <a class="paper-link" href="https://www.wilmingtonbiz.com/missing_pieces/2022/09/29/missing_pieces/23687" target="_blank" rel="noopener">Read</a>
 </div>
 
 <div class="paper-item">
@@ -433,6 +607,12 @@ Print, radio, TV, and podcast coverage, commentary, and quarterly interviews.
   <span class="paper-date">Aug 2022</span>
   <span class="paper-title">WWAY &mdash; "Regional economist speaks on federal student loan forgiveness plan's economic impact."</span>
   <a class="paper-link" href="https://www.wwaytv3.com/regional-economist-speaks-on-federal-student-loan-forgiveness-plans-economic-impact/" target="_blank" rel="noopener">Read</a>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">Nov 2021</span>
+  <span class="paper-title">WWAY &mdash; "Food prices spike in grocery stores as inflation surges."</span>
+  <a class="paper-link" href="https://www.wwaytv3.com/food-prices-spike-in-grocery-stores-as-inflation-surges/" target="_blank" rel="noopener">Read</a>
 </div>
 
 </div>
