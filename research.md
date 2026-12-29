@@ -3,25 +3,6 @@ layout: page
 title: Applied Reports, Academic research, and Presentations
 eyebrow: 
 permalink: /research/
-# Working papers, in display order (titles and dates only).
-# For coauthors, add a line such as:  with: "A. Name"
-working_papers:
-  - title: "Financial Resources and Hospital Visits"
-    date: "November 2024"
-  - title: "Does the Entry of Low-Cost Airlines Influence Regional Economic Growth?"
-    date: "November 2025"
-  - title: "On WARN Notices and Economic Activity"
-    date: "November 2025"
-  - title: "Foot Traffic, Jobs, and Housing after Small-College Closures"
-    date: "October 2026"
-  - title: "Evaluating The Effect of North Carolina's Job Development Investment Grants on Hiring, Earnings, and Housing"
-    date: "November 2026"
-  - title: "Does Place-Based Policy Work? Evidence from North Carolina's County Distress Tier System"
-    date: "December 2026"
-  - title: "Spatial Evidence on Consumer Activity from Alaska's Universal Cash Transfer"
-    date: "December 2026"
-  - title: "Program Access and Disability Receipt: Evidence from the Conn Fraud"
-    date: "December 2026"
 ---
 
 {% assign pdf_ext = ".pdf" %}
@@ -200,12 +181,47 @@ working_papers:
 <h3>Working Papers</h3>
 
 <div class="paper-list" id="academic-list" data-per-page="5">
-{% for wp in page.working_papers %}
-  <div class="paper-item">
-    <span class="paper-date">{{ wp.date }}</span>
-    <span class="paper-title">{{ wp.title }}{% if wp.with %} (with {{ wp.with }}){% endif %}</span>
-  </div>
-{% endfor %}
+
+<div class="paper-item">
+  <span class="paper-date">November 2024</span>
+  <span class="paper-title">Financial Resources and Hospital Visits</span>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">November 2025</span>
+  <span class="paper-title">Does the Entry of Low-Cost Airlines Influence Regional Economic Growth?</span>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">November 2025</span>
+  <span class="paper-title">On WARN Notices and Economic Activity</span>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">October 2026</span>
+  <span class="paper-title">Foot Traffic, Jobs, and Housing after Small-College Closures</span>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">November 2026</span>
+  <span class="paper-title">Evaluating The Effect of North Carolina's Job Development Investment Grants on Hiring, Earnings, and Housing</span>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">December 2026</span>
+  <span class="paper-title">Does Place-Based Policy Work? Evidence from North Carolina's County Distress Tier System</span>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">December 2026</span>
+  <span class="paper-title">Spatial Evidence on Consumer Activity from Alaska's Universal Cash Transfer</span>
+</div>
+
+<div class="paper-item">
+  <span class="paper-date">December 2026</span>
+  <span class="paper-title">Program Access and Disability Receipt: Evidence from the Conn Fraud</span>
+</div>
+
 </div>
 
 <div class="paper-pagination" id="academic-list-pagination"></div>
