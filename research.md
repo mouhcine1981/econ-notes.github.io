@@ -6,24 +6,23 @@ permalink: /research/
 # Working papers, in display order (titles and dates only).
 # For coauthors, add a line such as:  with: "A. Name"
 working_papers:
-- title: "Financial Resources and Hospital Visits"
+  - title: "Financial Resources and Hospital Visits"
     date: "November 2024"
- - title: "Does the Entry of Low-Cost Airlines Influence Regional Economic Growth?"
+  - title: "Does the Entry of Low-Cost Airlines Influence Regional Economic Growth?"
     date: "November 2025"
-   - title: "On WARN Notices and Economic Activity"
+  - title: "On WARN Notices and Economic Activity"
     date: "November 2025"
   - title: "Foot Traffic, Jobs, and Housing after Small-College Closures"
     date: "October 2026"
-  - title: "Evaluating The Effect of North Carolina's Job Development Investment Grants on Hiring, Earnings, and Housing after "
+  - title: "Evaluating The Effect of North Carolina's Job Development Investment Grants on Hiring, Earnings, and Housing"
     date: "November 2026"
   - title: "Does Place-Based Policy Work? Evidence from North Carolina's County Distress Tier System"
     date: "December 2026"
-  - title: " Spatial Evidence on Consumer Activity from Alaska's Universal Cash Transfer"
+  - title: "Spatial Evidence on Consumer Activity from Alaska's Universal Cash Transfer"
     date: "December 2026"
   - title: "Program Access and Disability Receipt: Evidence from the Conn Fraud"
     date: "December 2026"
 ---
-
 
 {% assign pdf_ext = ".pdf" %}
 {% assign pptx_ext = ".pptx" %}
